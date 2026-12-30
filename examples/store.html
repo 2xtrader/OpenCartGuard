@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juniper / Demo store</title>
+<style>
+body { background:#f4efe6; color:#143e38; text-align:center; font:18px system-ui }
+main { margin:8vh auto; max-width:340px }
+h1 { font:52px Georgia; margin:12px }
+button { background:transparent; color:inherit; border:1px solid; padding:12px 28px }
+button[aria-pressed=true] { background:#143e38; color:white }
+</style>
+<main>
+  <small>DEMO STORE</small>
+  <h1>Juniper</h1>
+  <img id="hero" src="20ml.svg" alt="Juniper bottle" height="230">
+  <p id="price">₹499</p>
+  <button id="small" aria-pressed="true">20 ml</button>
+  <button id="large" aria-pressed="false">50 ml</button>
+</main>
+<script>
+for (const button of document.querySelectorAll('button')) {
+  button.onclick = () => {
+    const large = button.id === 'large'
+    document.querySelector('#price').textContent = large ? '₹999' : '₹499'
+    document.querySelector('#hero').src = large ? '50ml.svg' : '20ml.svg'
+    for (const option of document.querySelectorAll('button'))
+      option.setAttribute('aria-pressed', String(button === option))
+  }
+}
+</script>
+</html>

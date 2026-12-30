@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 230">
+  <ellipse cx="90" cy="211" rx="74" ry="7" fill="#143e38" opacity=".12"/>
+  <g transform="translate(90 210) scale(1)">
+    <rect x="-28" y="-202" width="56" height="48" rx="6" fill="#b38d50"/>
+    <rect x="-65" y="-162" width="130" height="162" rx="20" fill="#143e38"/>
+    <rect x="-53" y="-124" width="106" height="88" fill="#f4efe6"/>
+    <text y="-80" text-anchor="middle" font-family="serif" fill="#143e38">JUNIPER</text>
+    <text y="-58" text-anchor="middle" font-size="12" fill="#143e38">50 ml</text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "name": "opencartguard",
+  "version": "0.1.0",
+  "description": "Verify storefront variants in a real browser",
+  "type": "module",
+  "license": "MIT",
+  "repository": "github:2xtrader/OpenCartGuard",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "opencartguard": "./cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node cli.js --demo"
+  },
+  "dependencies": {
+    "playwright": "1.66.1"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "price": "#price",
+  "image": "#hero",
+  "variants": [
+    {
+      "click": "#small",
+      "price": "₹499",
+      "image": "20ml.svg"
+    },
+    {
+      "click": "#large",
+      "price": "₹999",
+      "image": "50ml.svg"
+    }
+  ]
+}
